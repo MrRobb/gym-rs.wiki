@@ -1,6 +1,6 @@
 # Table of environments
 
-|Environment Id|Observation Space|Action Space|Reward Range|tStepL|Trials|rThresh|
+|Environment Id|Observation Space|Action Space|Reward Range|Max Episode Steps|Nondeterministic|Reward Threshold|
 |--------------|-----------------|------------|------------|------|------|-------|
 | Acrobot-v1|Box(6,)|Discrete(3)|(-inf, inf)|500|False|-100.0|
 | Adventure-ram-v0|Box(128,)|Discrete(18)|(-inf, inf)|10000|False|None|
